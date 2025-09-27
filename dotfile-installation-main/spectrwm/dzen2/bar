@@ -1,0 +1,57 @@
+#!/bin/bash
+
+# Source the color definitions
+source ~/.config/spectrwm/dzen2/colors
+
+# Define icon paths
+ICON_PATH="$HOME/.config/spectrwm/dzen2/icons"
+
+# ICONS
+ARCH_ICON="^i($ICON_PATH/arch.xbm)"
+PDF_ICON="^i($ICON_PATH/file.xbm)"
+
+# Scripts
+PKEYS="sh ~/.config/spectrwm/scripts/toggle-spectrwm-keys"
+SKEYS="sh ~/.config/spectrwm/scripts/toggle-sxhkd-keys"
+MENU="rdmenu"
+
+# Function to get the content for the bar
+get_content() {
+  # Define items with color
+  doc_item="${C10}^ca(1,sh ~/.config/spectrwm/dzen2/scripts/docs)$PDF_ICON^ca()"
+  dot_item="${C10}^ca(1,sh ~/.config/spectrwm/dzen2/scripts/dots)$PDF_ICON^ca()"
+  clip_item="${C12}^ca(1,clipmenu)$PDF_ICON^ca()"
+  pkeys="${C14}^ca(1,$PKEYS)$PDF_ICON^ca()"
+  skeys="${C14}^ca(1,$SKEYS)$PDF_ICON^ca()"
+
+  # Concatenate all content with color
+  content="${doc_item} ${dot_item}            ${clip_item}            ${pkeys} ${skeys}"
+
+  echo "$content"
+}
+
+# Function to update the panel content
+update_panel() {
+  content=$(get_content)
+
+  # Calculate padding to center the content within the panel width
+  content_width=$(( ${#content} ))  # Rough estimate for content width
+  padding=$(( ($PANEL_WIDTH - content_width) / 2 + 170 ))  # Shift content to the left by 150px
+
+  echo "^pa($padding)$content"
+}
+
+# Screen dimensions and panel settings
+SCREEN_WIDTH=1920
+SCREEN_HEIGHT=1080
+PANEL_WIDTH=250  # Adjust within the range of 420-480px
+PANEL_HEIGHT=26
+PANEL_X=$(( (SCREEN_WIDTH - PANEL_WIDTH) / 2 ))  # Center horizontally
+PANEL_Y=$((SCREEN_HEIGHT - PANEL_HEIGHT))  # Position at the bottom
+
+# Launch dzen2 with adjusted geometry and other parameters
+while true; do
+  update_panel
+  sleep 1
+done | dzen2 -fn 'ubuntu-mono-10' -x $PANEL_X -y $PANEL_Y -w $PANEL_WIDTH -h $PANEL_HEIGHT -bg '#151515' -fg '#ffffff' -p &
+

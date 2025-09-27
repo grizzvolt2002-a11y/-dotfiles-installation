@@ -1,0 +1,12 @@
+#!/bin/bash
+
+characters=(" 龙 " " 凤 " " 虎 " " 鹰 " " 星 " " 月 " " 海 " " 山 " " 风 " " 雨 " " 雪 " " 火 " " 花 " " 树 " " 河 " " 光 " " 暗 " " 梦 " " 学 " " 书 ")
+center_chars=""
+color_index=1
+
+for char in "${characters[@]}"; do
+    center_chars+="+@fg=$color_index;$char"
+    color_index=$(( (color_index % 5) + 1 ))
+done
+
+printf "%s" "$center_chars"

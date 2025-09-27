@@ -1,0 +1,31 @@
+  #!/bin/bash
+
+# Global background and foreground colors
+export BG="^bg(#151515)" # Tokyonight Background
+export FG="^fg(#c0caf5)" # Tokyonight Foreground
+
+# Color palette (mixed between Tokyonight Storm and Solarized)
+export C1="^bg(#002b36)"  # Solarized Base02 (Background)
+export C2="^fg(#268bd2)"  # Solarized Blue
+export C3="^bg(#2e3440)"  # Tokyonight Dark Background
+export C4="^fg(#8ec07c)"  # Tokyonight Green
+export C5="^bg(#073642)"  # Solarized Base03 (Background)
+export C6="^fg(#d08770)"  # Tokyonight Orange
+export C7="^bg(#3c3836)"  # Tokyonight Dark Gray Background
+export C8="^fg(#b8bb26)"  # Tokyonight Yellow
+export C9="^bg(#1d202f)"  # Tokyonight Background
+export C10="^fg(#d79921)" # Tokyonight Gold
+export C11="^bg(#002b36)" # Solarized Base02 (Background)
+export C12="^fg(#689d6a)" # Tokyonight Aqua
+export C13="^bg(#3c3836)" # Tokyonight Dark Gray Background
+export C14="^fg(#fb4934)" # Tokyonight Red
+export C15="^bg(#073642)" # Solarized Base03 (Background)
+export C16="^fg(#a89984)" # Tokyonight Light Gray
+
+# Additional focused and occupied colors
+export FOCUSED_BG="^bg(#151515)"
+export FOCUSED_FG="^fg(#504e4e)"
+export OCCUPIED_FG="^fg(#c94c16)"
+export OCCUPIED_BG="^bg(#1d202f)"
+export FOCUSED_OCCUPIED_FG="^fg(#e0af68)"
+export FOCUSED_OCCUPIED_BG="^bg(#504e4e)"

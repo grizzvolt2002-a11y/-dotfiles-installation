@@ -1,0 +1,19 @@
+#!/bin/bash
+
+# Menu dimensions and position
+WIDTH=150
+HEIGHT=30
+X=850
+Y=1020
+
+# Colors
+FG_COLOR="#c0caf5"          # white
+BG_COLOR="#151515"          # black
+HEADER_COLOR="^fg(#268bd3)" # blue
+ITEM_COLOR="^fg(#e0af68)"   # green
+
+# Create the menu items with a header
+MENU_ITEMS="              ${HEADER_COLOR}Docs\n^ca(1,sm-pdf)${ITEM_COLOR}PDF Files^ca()^fg()\n^ca(1,sm-man)${ITEM_COLOR}Man Pages^ca()^fg()"
+
+# Launch dzen2 with the menu items
+echo -e "$MENU_ITEMS" | dzen2 -p -x $X -y $Y -w $WIDTH -h $HEIGHT -l 3 -sa c -ta l -fg $FG_COLOR -bg $BG_COLOR -e 'onstart=uncollapse;button1=exit'

@@ -1,0 +1,32 @@
+#!/bin/bash
+
+# Define the command to start dzen2 with appropriate parameters
+DZEN_CMD="~/.config/spectrwm/dzen2/bar &"
+
+# Function to start dzen2
+start_dzen2() {
+  eval $DZEN_CMD
+  if [ $? -eq 0 ]; then
+    echo "Dzen2 started."
+  else
+    echo "Failed to start dzen2."
+  fi
+}
+
+# Function to stop dzen2
+stop_dzen2() {
+  pkill -x "dzen2"
+  if [ $? -eq 0 ]; then
+    echo "Dzen2 stopped."
+  else
+    echo "Failed to stop dzen2."
+  fi
+}
+
+# Check if dzen2 is running
+if pgrep -x "dzen2" >/dev/null; then
+  stop_dzen2
+else
+  start_dzen2
+fi
+

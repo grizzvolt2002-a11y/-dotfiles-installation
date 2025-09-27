@@ -1,0 +1,22 @@
+
+#
+# Favorite Apps ("alt + o + {x,y,z}")
+##################################################################
+#                                KEYCHORDS                      ##
+##################################################################
+#
+# Iriunwebcam
+alt + o; {c, g, l, p}
+	{google-chrome-stable, gimp, l3afpad, pavucontrol}
+
+alt + m; {F12, F11, F10}
+  {rdmenu, sm-dots, sm-dmscr}
+
+alt + p; {d, m}
+  {sm-pdf, sm-man}
+
+# Panel
+super + alt + p
+    ~/.config/spectrwm/scripts/toggle-panel
+
+

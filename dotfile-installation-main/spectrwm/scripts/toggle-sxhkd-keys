@@ -1,0 +1,32 @@
+#!/bin/bash
+
+# Define the command to start Conky with appropriate parameters
+CONKY_CMD="conky -c ~/.pekwm/conky/sxhkd-keys.conf &"
+
+# Function to start Conky
+start_conky() {
+  eval $CONKY_CMD
+  if [ $? -eq 0 ]; then
+    echo "Conky started."
+  else
+    echo "Failed to start Conky."
+  fi
+}
+
+# Function to stop Conky
+stop_conky() {
+  pkill -f "conky"
+  if [ $? -eq 0 ]; then
+    echo "Conky stopped."
+  else
+    echo "Failed to stop Conky."
+  fi
+}
+
+# Check if Conky is running
+if pgrep -f "conky" >/dev/null; then
+  stop_conky
+else
+  start_conky
+fi
+

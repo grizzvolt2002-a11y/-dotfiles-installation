@@ -1,0 +1,40 @@
+#!/bin/bash
+
+# Define the command to start Conky with the minimal configuration
+CONKY_CMD="conky -c $HOME/.config/spectrwm/conky/spectr-keys.conf"
+
+# Function to start Conky
+start_conky() {
+  $CONKY_CMD &
+  CONKY_PID=$!
+  echo "Started Conky with PID: $CONKY_PID"
+  if [ $? -eq 0 ]; then
+    echo "Conky started."
+  else
+    echo "Failed to start Conky."
+  fi
+}
+
+# Function to stop Conky
+stop_conky() {
+  CONKY_PID=$(pgrep -f "conky -c ~/.config/spectrwm/conky/spectr-keys.conf")
+  if [ -n "$CONKY_PID" ]; then
+    kill "$CONKY_PID"
+    echo "Stopping Conky with PID: $CONKY_PID"
+    if [ $? -eq 0 ]; then
+      echo "Conky stopped."
+    else
+      echo "Failed to stop Conky."
+    fi
+  else
+    echo "Conky is not running."
+  fi
+}
+
+# Check if Conky is running
+if pgrep -f "conky -c ~/.config/spectrwm/conky/spectr-keys.conf" >/dev/null; then
+  stop_conky
+else
+  start_conky
+fi
+

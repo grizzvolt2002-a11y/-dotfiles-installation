@@ -1,0 +1,1374 @@
+openbox_menu:
+  attributes: {}
+  children:
+  - menu:
+      attributes:
+        id: root-menu
+        label: rdmenu
+      children:
+      - menu:
+          attributes:
+            id: '1'
+            label: Development
+          children:
+          - item:
+              attributes:
+                label: Electron 30
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: electron30
+          - item:
+              attributes:
+                label: IDLE (Python IDE)
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: idle
+          - item:
+              attributes:
+                label: Python
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-terminal -e python
+          - item:
+              attributes:
+                label: Tclsh8.6
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-terminal -e tclsh8.6
+      - menu:
+          attributes:
+            id: '2'
+            label: Editors
+          children:
+          - item:
+              attributes:
+                label: AA Fire
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-terminal -e aafire -driver slang
+          - item:
+              attributes:
+                label: Mousepad
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: mousepad
+          - item:
+              attributes:
+                label: Nano
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-terminal -e nano
+          - item:
+              attributes:
+                label: Neovim
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-terminal -e nvim
+          - item:
+              attributes:
+                label: Vim
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-terminal -e vim
+      - menu:
+          attributes:
+            id: '18'
+            label: Games
+          children:
+          - menu:
+              attributes:
+                id: '9'
+                label: Adventure
+              children:
+              - item:
+                  attributes:
+                    label: Sclient
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: sclient
+          - menu:
+              attributes:
+                id: '10'
+                label: Arcade
+              children:
+              - item:
+                  attributes:
+                    label: PacMan
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: pacman
+      - menu:
+          attributes:
+            id: '6'
+            label: Graphics
+          children:
+          - item:
+              attributes:
+                label: Flameshot
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: /usr/bin/flameshot
+          - item:
+              attributes:
+                label: GNU Image Manipulation Program
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: gimp-2.10
+          - item:
+              attributes:
+                label: GraphicsMagick
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: 'gm display logo:'
+          - item:
+              attributes:
+                label: Inkscape
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: inkscape
+          - item:
+              attributes:
+                label: Ristretto Image Viewer
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: ristretto
+          - item:
+              attributes:
+                label: The GIMP
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: gimp
+          - item:
+              attributes:
+                label: XDvi
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xdvi
+      - menu:
+          attributes:
+            id: '7'
+            label: Multimedia
+          children:
+          - item:
+              attributes:
+                label: ALSA mixer
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-terminal -e alsamixer
+          - item:
+              attributes:
+                label: mpv Media Player
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: mpv --player-operation-mode=pseudo-gui
+          - item:
+              attributes:
+                label: OBS Studio
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: flatpak run --branch=stable --arch=x86_64 --command=obs
+                        com.obsproject.Studio
+          - item:
+              attributes:
+                label: obs-studio-plus (25.0.8)
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: obs-studio-plus-25.0.8-x86-64_4d338ddfd2565993f1fbcf32bed582b3.AppImage
+          - item:
+              attributes:
+                label: Parole Media Player
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: parole
+          - item:
+              attributes:
+                label: Qt V4L2 test Utility
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: qv4l2
+          - item:
+              attributes:
+                label: Qt V4L2 video capture utility
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: qvidcap
+          - item:
+              attributes:
+                label: Xfburn
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfburn
+      - menu:
+          attributes:
+            id: '5'
+            label: Network
+          children:
+          - item:
+              attributes:
+                label: Avahi SSH Server Browser
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: bssh
+          - item:
+              attributes:
+                label: Avahi VNC Server Browser
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: bvnc
+          - item:
+              attributes:
+                label: FireFox
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: firefox
+          - item:
+              attributes:
+                label: Google Chrome
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: google-chrome-stable
+          - item:
+              attributes:
+                label: Mail Reader
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: exo-open --launch MailReader
+          - item:
+              attributes:
+                label: Web Browser
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: exo-open --launch WebBrowser
+      - menu:
+          attributes:
+            id: '3'
+            label: Office
+          children:
+          - item:
+              attributes:
+                label: Dictionary
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-dict
+          - item:
+              attributes:
+                label: Document Viewer
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: evince
+          - item:
+              attributes:
+                label: Obsidian
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: /usr/bin/obsidian
+          - item:
+              attributes:
+                label: tkremind
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: tkremind
+          - item:
+              attributes:
+                label: Zathura
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: zathura
+      - menu:
+          attributes:
+            id: '4'
+            label: Science
+          children:
+          - item:
+              attributes:
+                label: bc
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-terminal -e bc
+          - item:
+              attributes:
+                label: dc
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-terminal -e dc
+      - menu:
+          attributes:
+            id: '19'
+            label: Shells
+          children:
+          - item:
+              attributes:
+                label: Alacritty
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: alacritty
+          - item:
+              attributes:
+                label: File Manager PCManFM
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: pcmanfm
+          - item:
+              attributes:
+                label: GIT
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-terminal -e git
+          - item:
+              attributes:
+                label: kitty
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: kitty
+          - item:
+              attributes:
+                label: LXTerminal
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: lxterminal
+          - item:
+              attributes:
+                label: ST
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: st
+          - item:
+              attributes:
+                label: Thunar File Manager
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: thunar
+          - item:
+              attributes:
+                label: Xfce Terminal
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-terminal
+      - menu:
+          attributes:
+            id: '37'
+            label: System
+          children:
+          - menu:
+              attributes:
+                id: '36'
+                label: Settings
+              children:
+              - menu:
+                  attributes:
+                    id: '21'
+                    label: GNOME
+                  children:
+                  - item:
+                      attributes:
+                        label: Advanced Network Configuration
+                      children:
+                      - action:
+                          attributes:
+                            name: Execute
+                          children:
+                          - execute:
+                              attributes: {}
+                              text: nm-connection-editor
+                  - item:
+                      attributes:
+                        label: Privilege granting
+                      children:
+                      - action:
+                          attributes:
+                            name: Execute
+                          children:
+                          - execute:
+                              attributes: {}
+                              text: gksu-properties
+              - menu:
+                  attributes:
+                    id: '35'
+                    label: Xfce
+                  children:
+                  - item:
+                      attributes:
+                        label: Panel Profiles
+                      children:
+                      - action:
+                          attributes:
+                            name: Execute
+                          children:
+                          - execute:
+                              attributes: {}
+                              text: xfce4-panel-profiles
+                  - item:
+                      attributes:
+                        label: Settings Manager
+                      children:
+                      - action:
+                          attributes:
+                            name: Execute
+                          children:
+                          - execute:
+                              attributes: {}
+                              text: xfce4-settings-manager
+              - item:
+                  attributes:
+                    label: Accessibility
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: xfce4-accessibility-settings
+              - item:
+                  attributes:
+                    label: Appearance
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: xfce4-appearance-settings
+              - item:
+                  attributes:
+                    label: AppImageLauncher Settings
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: AppImageLauncherSettings
+              - item:
+                  attributes:
+                    label: ARandR
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: arandr
+              - item:
+                  attributes:
+                    label: ArcoLinux Welcome
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: arcolinux-welcome-app
+              - item:
+                  attributes:
+                    label: Clipboard Manager Settings
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: xfce4-clipman-settings
+              - item:
+                  attributes:
+                    label: Color Profiles
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: xfce4-color-settings
+              - item:
+                  attributes:
+                    label: Customize Look and Feel
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: lxappearance
+              - item:
+                  attributes:
+                    label: Default Applications
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: xfce4-mime-settings
+              - item:
+                  attributes:
+                    label: Desktop
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: xfdesktop-settings
+              - item:
+                  attributes:
+                    label: Desktop Preferences
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: pcmanfm --desktop-pref
+              - item:
+                  attributes:
+                    label: Display
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: xfce4-display-settings
+              - item:
+                  attributes:
+                    label: File Manager Settings
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: thunar-settings
+              - item:
+                  attributes:
+                    label: Keyboard
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: xfce4-keyboard-settings
+              - item:
+                  attributes:
+                    label: Mouse and Touchpad
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: xfce4-mouse-settings
+              - item:
+                  attributes:
+                    label: nitrogen
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: nitrogen
+              - item:
+                  attributes:
+                    label: Notifications
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: xfce4-notifyd-config
+              - item:
+                  attributes:
+                    label: Openbox Configuration Manager
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: obconf
+              - item:
+                  attributes:
+                    label: Openbox Menu Editor
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: obmenu3
+              - item:
+                  attributes:
+                    label: Panel
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: xfce4-panel --preferences
+              - item:
+                  attributes:
+                    label: Power Manager
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: xfce4-power-manager-settings
+              - item:
+                  attributes:
+                    label: Preferred Applications
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: libfm-pref-apps
+              - item:
+                  attributes:
+                    label: Removable Drives and Media
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: thunar-volman-settings
+              - item:
+                  attributes:
+                    label: Session and Startup
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: xfce4-session-settings
+              - item:
+                  attributes:
+                    label: Settings Editor
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: xfce4-settings-editor
+              - item:
+                  attributes:
+                    label: Text Editor Settings
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: mousepad --preferences
+              - item:
+                  attributes:
+                    label: Window Manager
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: xfwm4-settings
+              - item:
+                  attributes:
+                    label: Window Manager Tweaks
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: xfwm4-tweaks-settings
+              - item:
+                  attributes:
+                    label: Workspaces
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: xfwm4-workspace-settings
+              - item:
+                  attributes:
+                    label: Xfce Screensaver
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: xfce4-screensaver-preferences
+              - item:
+                  attributes:
+                    label: Xfce Terminal Settings
+                  children:
+                  - action:
+                      attributes:
+                        name: Execute
+                      children:
+                      - execute:
+                          attributes: {}
+                          text: xfce4-terminal --preferences
+          - item:
+              attributes:
+                label: Avahi Zeroconf Browser
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: avahi-discover
+          - item:
+              attributes:
+                label: GDM Setup
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: gksu gdmsetup
+          - item:
+              attributes:
+                label: GParted
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: gparted
+          - item:
+              attributes:
+                label: Htop
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-terminal -e htop
+          - item:
+              attributes:
+                label: jgmenu
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: jgmenu_run
+          - item:
+              attributes:
+                label: Log Out
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-session-logout
+          - item:
+              attributes:
+                label: pstree
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-terminal -e pstree
+          - item:
+              attributes:
+                label: Pstree
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-terminal -e pstree.x11
+          - item:
+              attributes:
+                label: Sensor Viewer
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-sensors
+          - item:
+              attributes:
+                label: Software Token
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: stoken-gui
+          - item:
+              attributes:
+                label: Software Token (small)
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: stoken-gui --small
+          - item:
+              attributes:
+                label: Task Manager
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-taskmanager
+          - item:
+              attributes:
+                label: Top
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-terminal -e top
+          - item:
+              attributes:
+                label: Zellij
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-terminal -e zellij
+      - menu:
+          attributes:
+            id: '38'
+            label: Utilities
+          children:
+          - item:
+              attributes:
+                label: About Xfce
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-about
+          - item:
+              attributes:
+                label: Application Finder
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-appfinder
+          - item:
+              attributes:
+                label: Clipboard Manager
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-clipman
+          - item:
+              attributes:
+                label: Console Matrix (Text)
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-terminal -e cmatrix
+          - item:
+              attributes:
+                label: Console Matrix (Virtual Console)
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-terminal -e cmatrix -l
+          - item:
+              attributes:
+                label: Console Matrix (X11)
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: cmatrix -x
+          - item:
+              attributes:
+                label: File Manager
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: exo-open --launch FileManager
+          - item:
+              attributes:
+                label: File Roller
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: file-roller
+          - item:
+              attributes:
+                label: Info
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-terminal -e info
+          - item:
+              attributes:
+                label: Notes
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-notes
+          - item:
+              attributes:
+                label: picom
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: picom
+          - item:
+              attributes:
+                label: Run Program...
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-appfinder --collapsed
+          - item:
+              attributes:
+                label: Screenshot
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-screenshooter
+          - item:
+              attributes:
+                label: Terminal Emulator
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: exo-open --launch TerminalEmulator
+          - item:
+              attributes:
+                label: Xev
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xfce4-terminal -e xev
+          - item:
+              attributes:
+                label: Xkill
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xkill
+          - item:
+              attributes:
+                label: Xrefresh
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xrefresh
+          - item:
+              attributes:
+                label: Xsetroot
+              children:
+              - action:
+                  attributes:
+                    name: Execute
+                  children:
+                  - execute:
+                      attributes: {}
+                      text: xsetroot
+      - separator:
+          attributes: {}
+          text: null
+      - menu:
+          attributes:
+            id: '40'
+            label: OpenBox
+          children:
+          - menu:
+              attributes:
+                id: client-list-menu
+              text: null
+          - item:
+              attributes:
+                label: Reconfigure
+              children:
+              - action:
+                  attributes:
+                    name: Reconfigure
+                  text: null
+          - separator:
+              attributes: {}
+              text: null
+          - item:
+              attributes:
+                label: Exit
+              children:
+              - action:
+                  attributes:
+                    name: Exit
+                  text: null

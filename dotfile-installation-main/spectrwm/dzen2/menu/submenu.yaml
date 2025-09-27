@@ -1,0 +1,123 @@
+- Submenu Label: Development
+  Submenu ID: '1'
+  - Sublabels:
+    - Sublabel: Electron 30
+    - Sublabel: IDLE (Python IDE)
+    - Sublabel: Python
+    - Sublabel: Tclsh8.6
+
+- Submenu Label: Editors
+  Submenu ID: '2'
+  - Sublabels:
+    - Sublabel: AA Fire
+    - Sublabel: Mousepad
+    - Sublabel: Nano
+    - Sublabel: Neovim
+    - Sublabel: Vim
+
+- Submenu Label: Graphics
+  Submenu ID: '6'
+  - Sublabels:
+    - Sublabel: Flameshot
+    - Sublabel: GNU Image Manipulation Program
+    - Sublabel: GraphicsMagick
+    - Sublabel: Inkscape
+    - Sublabel: Ristretto Image Viewer
+    - Sublabel: The GIMP
+    - Sublabel: XDvi
+
+- Submenu Label: Multimedia
+  Submenu ID: '7'
+  - Sublabels:
+    - Sublabel: ALSA mixer
+    - Sublabel: mpv Media Player
+    - Sublabel: OBS Studio
+    - Sublabel: obs-studio-plus (25.0.8)
+    - Sublabel: Parole Media Player
+    - Sublabel: Qt V4L2 test Utility
+    - Sublabel: Qt V4L2 video capture utility
+    - Sublabel: Xfburn
+
+- Submenu Label: Network
+  Submenu ID: '5'
+  - Sublabels:
+    - Sublabel: Avahi SSH Server Browser
+    - Sublabel: Avahi VNC Server Browser
+    - Sublabel: FireFox
+    - Sublabel: Google Chrome
+    - Sublabel: Mail Reader
+    - Sublabel: Web Browser
+
+- Submenu Label: Office
+  Submenu ID: '3'
+  - Sublabels:
+    - Sublabel: Dictionary
+    - Sublabel: Document Viewer
+    - Sublabel: Obsidian
+    - Sublabel: tkremind
+    - Sublabel: Zathura
+
+- Submenu Label: Science
+  Submenu ID: '4'
+  - Sublabels:
+    - Sublabel: bc
+    - Sublabel: dc
+
+- Submenu Label: Shells
+  Submenu ID: '19'
+  - Sublabels:
+    - Sublabel: Alacritty
+    - Sublabel: File Manager PCManFM
+    - Sublabel: GIT
+    - Sublabel: kitty
+    - Sublabel: LXTerminal
+    - Sublabel: ST
+    - Sublabel: Thunar File Manager
+    - Sublabel: Xfce Terminal
+
+- Submenu Label: System
+  Submenu ID: '37'
+  - Sublabels:
+    - Sublabel: Avahi Zeroconf Browser
+    - Sublabel: GDM Setup
+    - Sublabel: GParted
+    - Sublabel: Htop
+    - Sublabel: jgmenu
+    - Sublabel: Log Out
+    - Sublabel: pstree
+    - Sublabel: Pstree
+    - Sublabel: Sensor Viewer
+    - Sublabel: Software Token
+    - Sublabel: Software Token (small)
+    - Sublabel: Task Manager
+    - Sublabel: Top
+    - Sublabel: Zellij
+
+- Submenu Label: Utilities
+  Submenu ID: '38'
+  - Sublabels:
+    - Sublabel: About Xfce
+    - Sublabel: Application Finder
+    - Sublabel: Clipboard Manager
+    - Sublabel: Console Matrix (Text)
+    - Sublabel: Console Matrix (Virtual Console)
+    - Sublabel: Console Matrix (X11)
+    - Sublabel: File Manager
+    - Sublabel: File Roller
+    - Sublabel: Info
+    - Sublabel: Notes
+    - Sublabel: picom
+    - Sublabel: Run Program...
+    - Sublabel: Screenshot
+    - Sublabel: Terminal Emulator
+    - Sublabel: Xev
+    - Sublabel: Xkill
+    - Sublabel: Xrefresh
+    - Sublabel: Xsetroot
+
+- Submenu Label: OpenBox
+  Submenu ID: '40'
+  - Sublabels:
+    - Sublabel: Reconfigure
+    - Sublabel: Exit
+
